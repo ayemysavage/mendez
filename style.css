@@ -421,3 +421,6 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .88em;
 }
 
 .hero h1 { font-size: clamp(3rem, 8.4vw, 5.2rem); }
+
+/* A jump to a section should stop below the sticky bar, not under it. */
+section[id] { scroll-margin-top: 96px; }
