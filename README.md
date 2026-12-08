@@ -1,17 +1,7 @@
-# mendez
+# mendez — moved
 
-The self-promo page for Mendez Holliday: free AI courses, books, coloring
-books and the 60-minute coaching call. Published at
-https://ayemysavage.github.io/mendez/
+The promo page now lives at the root of
+https://ayemysavage.github.io/ so the short link is the man's page.
 
-One static page. No build step. The game's own page is in the `ayemysavage.github.io`
-repository.
-
-## Edit it
-
-- `index.html` — all the copy and links
-- `style.css` — the palette at the top (`:root`)
-- `img/` — the Mister Savage art
-
-Free courses and coaching both point at `ayemendez.gumroad.com`. Amazon links go
-straight to the book, never to a search result.
+This repository only holds a redirect for anyone who saved the old
+`/mendez/` link.
